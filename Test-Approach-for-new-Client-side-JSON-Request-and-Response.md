@@ -31,7 +31,7 @@ Testing should be around the following use cases and possibilities: Each one of 
 1. Fields missing. Expected error and handled gracefully when either an ID or timestamp or both are missing fields. 
 1. Additional fields. Fail gracefully with an error thrown indicating an additional unexpected field  OR should ignore the additional field(s) (check requirements) 
 1. Network failure. Verify that no connection can be made to the server and that it is handled gracefully, possibly with an error message. Another attempt should be retried after a certain amount of time. Must find a way to simulate a network failure. 
-1. Load handling. Multiple requests are sent simultaneously and should be able to be handled without any performance degradation or other issues. can test with an artificially stressed network as well. 
+1. Load handling. Multiple requests are sent simultaneously and should be able to be handled without any performance degradation or other issues.
 1. Multiple browsers with different timings. Similar to load testing, and can be potentially rolled into it, this tests multiple browsers open at different times to ensure each request is handled correctly. The difference is that load testing will happen at the same time, while this testing will occur throughout the hour (e.g., a new different browser opens every 10 mins). Try various browsers (e.g. Chrome, Firefox, etc.)  
 1. Browser closed. Verify that no requests are sent during the time that the browser is closed and no errors take place
 
