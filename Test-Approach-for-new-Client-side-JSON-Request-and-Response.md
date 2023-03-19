@@ -6,9 +6,9 @@ Feature details:
 * JSON contains only an ID and a timestamp
 * The exact ID and timestamp can be checked in the extension 
 * The server will respond with a code: 
-** 2xx - timestamp is updated to the current date
-** 3xx or  5xx  - request is retired once, after 1 minute
-** 4xx - The ID and timestamp are deleted from the extension and the request should not be sent again
+   * 2xx - timestamp is updated to the current date
+   * 3xx or  5xx  - request is retired once, after 1 minute
+   * 4xx - The ID and timestamp are deleted from the extension and the request should not be sent again
 
 ### JSON example: 
 
