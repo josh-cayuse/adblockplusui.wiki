@@ -10,7 +10,7 @@ Feature details:
 * 3xx or  5xx  - request is retired once, after 1 minute
 * 4xx - The ID and timestamp are deleted from the extension and the request should not be sent again
 
-## JSON example: 
+### JSON example: 
 
 ```
 {
